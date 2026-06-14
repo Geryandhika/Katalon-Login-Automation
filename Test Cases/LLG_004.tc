@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>input username correctly&#xd;
+without password</description>
+   <name>LLG_004</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f99e32c6-08a4-4aff-abf2-9f2a3ee7ba0b</testCaseGuid>
+</TestCaseEntity>
